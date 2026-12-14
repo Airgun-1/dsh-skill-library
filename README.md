@@ -19,10 +19,12 @@
 ## 安装
 
 ```bash
-# 直接从目录安装（推荐开发时使用）
+# 从 GitHub 安装
+dsh plugin install https://github.com/Airgun-1/dsh-skill-library
+
+# 或从本地目录安装（开发时）
 dsh plugin install /path/to/dsh-skill-library
 
-# 或作为 bundle 安装进当前 profile
 # 面板位置：左侧边栏「技能库」
 ```
 
