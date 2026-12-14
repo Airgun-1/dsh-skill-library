@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill library",
+    "description": "Stores downloaded and self-made skills with per-skill switches, per-conversation scope, and a choice between host-picked and model-decided invocation."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "agent-experience": "编写或修改面向模型的工具定义（名称、描述、参数结构、系统提示片段），以及设计技能、上下文加载与多步骤工作流时使用，让信息更容易被找到、更省上下文。",
+  "cordis-composition-reference": "阅读或编写本 Harness 的 Cordis bundle patch 与 agent preset 时使用：Loader 的 YAML 写法（insert、按 id 覆盖、group、disabled、isolate、!!js）以及可安装的插件包清单。",
+  "cordis-plugin-development": "在本机 profile 中设计、审查、添加、启停、安装、配置或调试插件、bundle、页面、面板、工具与 MCP 连接时使用；也用于默认要落在 Web 界面里的可视化需求。",
+  "diagnose-windows-sandbox-acl": "Windows 上遇到意外的 DSH 沙箱访问拒绝时使用：工作区写入或列目录失败，或本来可读的路径读不到。内置命令会检查该路径与每一级父目录，并修复能证明的权限问题。",
+  "eac-desktop-tips": "Deepseek Harness EAC 桌面客户端功能速查：退出与后台运行、对话回退、插件市场、桌面宠物、Skills 与 MCP 管理的用法，以及常见问题的排查入口。",
+  "editing-cordis-compositions": "创建、修改或校验 agent preset 等 Cordis composition 时使用，包括判断该放在 Host 还是 preset，以及确认自建 preset 能正常挂载。",
+  "grill-me": "对自己的计划或设计做一场不留情面的追问（只由输入 /grill-me 触发）。",
+  "grilling": "围绕一个计划、决定或想法对用户穷追不舍地提问。用户想压力测试自己的思路，或说出任何与“grill”相关的说法时使用。",
+  "office": "创建、编辑、检查或转换 Office 文档、表格、演示文稿与 PDF 时使用，先据此选择合适的处理流程。",
+  "office-docx": "创建、读取、编辑并校验 Word 文档（.docx）。",
+  "office-export-pdf": "借助 LibreOffice Kit 把 Office 文档转换成指定格式的 PDF。",
+  "office-pptx": "创建、读取、编辑并校验 PowerPoint 演示文稿（.pptx）。",
+  "office-recalculate": "刷新表格的公式缓存，并用 LibreOffice Kit 校验计算后的取值。",
+  "office-render": "借助 LibreOffice Kit 渲染文档图片，或检查版面排版效果。",
+  "office-xlsx": "读取、创建、编辑并校验 Excel 工作簿、数据与公式（.xlsx）。"
+}
