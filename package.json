@@ -3,6 +3,14 @@
   "version": "1.0.0",
   "description": "技能库：集中存放下载与自制的技能，单独开关、按对话生效，并选择由宿主或模型决定调用。",
   "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Airgun-1/dsh-skill-library.git"
+  },
+  "homepage": "https://github.com/Airgun-1/dsh-skill-library#readme",
+  "bugs": {
+    "url": "https://github.com/Airgun-1/dsh-skill-library/issues"
+  },
   "type": "module",
   "keywords": [
     "dsh",
